@@ -27,7 +27,7 @@
     "@notionhq/notion-mcp-server": "^2.0.0"
   },
   "devDependencies": {
-    "@vercel/ncc": "^0.38.1",
+    "@vercel/ncc": "^0.44.0",
     "dotenv": "^17.2.3",
     "jest": "^30.2.0"
   }
